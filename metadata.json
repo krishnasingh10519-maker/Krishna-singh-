@@ -1,0 +1,6 @@
+{
+  "name": "Oxygen OS",
+  "description": "Personal life, fitness, and calisthenics OS with tasks, habits, calendar, journal, muscle map, workouts, analytics, and local snapshots.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
